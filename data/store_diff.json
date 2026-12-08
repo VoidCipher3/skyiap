@@ -1,30 +1,45 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-08 08:00:33",
+    "checked": "2026-12-08 08:30:34",
     "first_run": false,
-    "history_count": 14,
+    "history_count": 15,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-11-27 16:30:42",
-    "added": [
+    "at": "2026-12-08 08:30:34",
+    "added": [],
+    "removed": [
       {
         "sku": "xsolla.sky.snc220"
       }
     ],
-    "removed": [],
     "changed": [],
     "n": [
-      1,
       0,
+      1,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-08 08:30:34",
+      "added": [],
+      "removed": [
+        {
+          "sku": "xsolla.sky.snc220"
+        }
+      ],
+      "changed": [],
+      "n": [
+        0,
+        1,
+        0
+      ]
+    },
     {
       "at": "2026-11-27 16:30:42",
       "added": [
@@ -2229,7 +2244,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-08"
         ]
       ]
     }

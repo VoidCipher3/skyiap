@@ -13,7 +13,7 @@ const SCHEMA = 1;
 
 // 部署完 worker/ 底下的 Cloudflare Worker 後把網址貼在這裡。
 // 留空的話刷新按鈕會顯示「尚未設定」，不會亂送 request。
-const REFRESH_ENDPOINT = "https://skyiap.adam105195.workers.dev";
+const REFRESH_ENDPOINT = "https://skyiap.skydata.workers.dev";
 
 const DEFAULT_REGIONS = ["TW", "CN", "US", "JP", "KR", "HK"];
 const DEFAULT_BASE = { tw: "TWD", cn: "CNY", en: "USD", ja: "JPY", ko: "KRW" }[LANG] || "USD";

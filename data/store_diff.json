@@ -1,30 +1,75 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-11 15:30:36",
+    "checked": "2026-12-11 16:00:36",
     "first_run": false,
-    "history_count": 15,
+    "history_count": 16,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-12-08 08:30:34",
+    "at": "2026-12-11 16:00:36",
     "added": [],
     "removed": [
       {
-        "sku": "xsolla.sky.snc220"
+        "sku": "xsolla.sky.snc125"
+      },
+      {
+        "sku": "xsolla.sky.snc221"
+      },
+      {
+        "sku": "xsolla.sky.snc222"
+      },
+      {
+        "sku": "xsolla.sky.snc91"
+      },
+      {
+        "sku": "xsolla.sky.snc92"
+      },
+      {
+        "sku": "xsolla.sky.snc93"
       }
     ],
     "changed": [],
     "n": [
       0,
-      1,
+      6,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-11 16:00:36",
+      "added": [],
+      "removed": [
+        {
+          "sku": "xsolla.sky.snc125"
+        },
+        {
+          "sku": "xsolla.sky.snc221"
+        },
+        {
+          "sku": "xsolla.sky.snc222"
+        },
+        {
+          "sku": "xsolla.sky.snc91"
+        },
+        {
+          "sku": "xsolla.sky.snc92"
+        },
+        {
+          "sku": "xsolla.sky.snc93"
+        }
+      ],
+      "changed": [],
+      "n": [
+        0,
+        6,
+        0
+      ]
+    },
     {
       "at": "2026-12-08 08:30:34",
       "added": [],
@@ -2130,7 +2175,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },
@@ -2149,7 +2194,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },
@@ -2168,7 +2213,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },
@@ -2187,7 +2232,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },
@@ -2206,7 +2251,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },
@@ -2225,7 +2270,7 @@
       "appearances": [
         [
           "2026-11-27",
-          null
+          "2026-12-11"
         ]
       ]
     },

@@ -1,45 +1,45 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-17 02:30:34",
+    "checked": "2026-12-17 03:00:33",
     "first_run": false,
-    "history_count": 16,
+    "history_count": 17,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-12-11 16:00:36",
-    "added": [],
-    "removed": [
+    "at": "2026-12-17 03:00:33",
+    "added": [
       {
-        "sku": "xsolla.sky.snc125"
-      },
-      {
-        "sku": "xsolla.sky.snc221"
-      },
-      {
-        "sku": "xsolla.sky.snc222"
-      },
-      {
-        "sku": "xsolla.sky.snc91"
-      },
-      {
-        "sku": "xsolla.sky.snc92"
-      },
-      {
-        "sku": "xsolla.sky.snc93"
+        "sku": "xsolla.sky.snc220"
       }
     ],
+    "removed": [],
     "changed": [],
     "n": [
+      1,
       0,
-      6,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-17 03:00:33",
+      "added": [
+        {
+          "sku": "xsolla.sky.snc220"
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "n": [
+        1,
+        0,
+        0
+      ]
+    },
     {
       "at": "2026-12-11 16:00:36",
       "added": [],
@@ -2282,14 +2282,18 @@
         "ja": "真珠号",
         "ko": "진주"
       },
-      "group": "seasons",
+      "group": "evergreen",
       "image": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/366922/2c1b1f62a12496df09433d9861209feb.gif",
       "first": "2026-11-27",
-      "last": "2026-12-08",
+      "last": "2026-12-17",
       "appearances": [
         [
           "2026-11-27",
           "2026-12-08"
+        ],
+        [
+          "2026-12-17",
+          null
         ]
       ]
     }

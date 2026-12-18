@@ -1,30 +1,129 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-18 15:30:39",
+    "checked": "2026-12-18 16:00:52",
     "first_run": false,
-    "history_count": 17,
+    "history_count": 18,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-12-17 03:00:33",
+    "at": "2026-12-18 16:00:52",
     "added": [
       {
-        "sku": "xsolla.sky.snc220"
+        "sku": "xsolla.sky.snc03"
+      },
+      {
+        "sku": "xsolla.sky.snc101"
+      },
+      {
+        "sku": "xsolla.sky.snc102"
+      },
+      {
+        "sku": "xsolla.sky.snc137"
+      },
+      {
+        "sku": "xsolla.sky.snc138"
+      },
+      {
+        "sku": "xsolla.sky.snc17"
+      },
+      {
+        "sku": "xsolla.sky.snc172"
+      },
+      {
+        "sku": "xsolla.sky.snc173"
+      },
+      {
+        "sku": "xsolla.sky.snc174"
+      },
+      {
+        "sku": "xsolla.sky.snc18"
+      },
+      {
+        "sku": "xsolla.sky.snc40"
+      },
+      {
+        "sku": "xsolla.sky.snc41"
+      },
+      {
+        "sku": "xsolla.sky.snc42"
+      },
+      {
+        "sku": "xsolla.sky.snc73"
+      },
+      {
+        "sku": "xsolla.sky.snc76"
       }
     ],
     "removed": [],
     "changed": [],
     "n": [
-      1,
+      15,
       0,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-18 16:00:52",
+      "added": [
+        {
+          "sku": "xsolla.sky.snc03"
+        },
+        {
+          "sku": "xsolla.sky.snc101"
+        },
+        {
+          "sku": "xsolla.sky.snc102"
+        },
+        {
+          "sku": "xsolla.sky.snc137"
+        },
+        {
+          "sku": "xsolla.sky.snc138"
+        },
+        {
+          "sku": "xsolla.sky.snc17"
+        },
+        {
+          "sku": "xsolla.sky.snc172"
+        },
+        {
+          "sku": "xsolla.sky.snc173"
+        },
+        {
+          "sku": "xsolla.sky.snc174"
+        },
+        {
+          "sku": "xsolla.sky.snc18"
+        },
+        {
+          "sku": "xsolla.sky.snc40"
+        },
+        {
+          "sku": "xsolla.sky.snc41"
+        },
+        {
+          "sku": "xsolla.sky.snc42"
+        },
+        {
+          "sku": "xsolla.sky.snc73"
+        },
+        {
+          "sku": "xsolla.sky.snc76"
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "n": [
+        15,
+        0,
+        0
+      ]
+    },
     {
       "at": "2026-12-17 03:00:33",
       "added": [
@@ -2293,6 +2392,291 @@
         ],
         [
           "2026-12-17",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc03": {
+      "name": {
+        "tw": "宴會節禮包",
+        "cn": "宴会节礼包",
+        "en": "Days of Feast Pack",
+        "ja": "聖なる星の日々パック",
+        "ko": "연말연시 번들"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc03-41fca0c67aa38af84d4012b4ac0dbb80.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc101": {
+      "name": {
+        "tw": "暖洋洋雪人靴",
+        "cn": "暖洋洋雪怪靴子",
+        "en": "Cozy Hermit Boots",
+        "ja": "隠者のぬくもりブーツ",
+        "ko": "포근한 은둔자 부츠"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc101-265c903929406922db642013367bf1c7.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc102": {
+      "name": {
+        "tw": "冬季絎縫鋪雲斗篷",
+        "cn": "冬季绗缝夹云斗篷",
+        "en": "Winter Quilted Cape",
+        "ja": "冬編むキルティングケープ",
+        "ko": "겨울 퀼트 망토"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc102-c5ce2de2febfe56f3560b5dc0e0af2c4.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc137": {
+      "name": {
+        "tw": "仙境報春花圍裙套裝",
+        "cn": "仙境报春花围裙套装",
+        "en": "Wonderland Primrose Pinafore Set",
+        "ja": "不思議のエプロンドレス",
+        "ko": "이상한 나라 프림로즈 피나포레 세트"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc137-3b81ef268fd798ac17da568106526646.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc138": {
+      "name": {
+        "tw": "仙境咖啡館走廊",
+        "cn": "仙境咖啡厅走廊",
+        "en": "Wonderland Cafe Corridor",
+        "ja": "不思議のカフェの通り道",
+        "ko": "이상한 나라 카페 복도"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc138-ade974f119aa064626056c40ec24d164.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc17": {
+      "name": {
+        "tw": "宴會節之角",
+        "cn": "宴会节之角",
+        "en": "Days of Feast Horns",
+        "ja": "聖なる飾り角",
+        "ko": "연회의 날 뿔"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc17-0f020de435122a3372934c93a013c843.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc172": {
+      "name": {
+        "tw": "冬日圍巾斗篷",
+        "cn": "冬日围巾斗篷",
+        "en": "Winter Scarf Cape",
+        "ja": "冬編む雪花マフラー",
+        "ko": "겨울 스카프 망토"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc172-255a42283e8d8f024eee134014a4890e.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc173": {
+      "name": {
+        "tw": "蓬鬆冬裝",
+        "cn": "蓬松冬装",
+        "en": "Fluffy Winter Wear",
+        "ja": "冬編むふわふわ小物パック",
+        "ko": "푹신한 겨울 복장"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc173-7f682c9e22bbd1ba64473f04dcf73470.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc174": {
+      "name": {
+        "tw": "雪童飾品",
+        "cn": "小雪人饰品",
+        "en": "Snowkid Accessory",
+        "ja": "ゆきんこアクセサリー",
+        "ko": "눈의 아이 액세서리"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc174-7bd214c62f5272317830c03bc8b70fb3.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc18": {
+      "name": {
+        "tw": "雪花鬥篷",
+        "cn": "雪花斗篷",
+        "en": "Snowflake Cape",
+        "ja": "聖なる雪花ケープ",
+        "ko": "눈꽃망토"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc18-c9cfd5ca1e7b3865a90ace6225029be6.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc40": {
+      "name": {
+        "tw": "冬日盛宴雪景球",
+        "cn": "冬日盛宴雪景球",
+        "en": "Winter Feast Snowglobe",
+        "ja": "聖なる冬のスノードーム",
+        "ko": "겨울 연회 스노우볼"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc40-1381a859fc4635220dc48ca09c0cf713.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc41": {
+      "name": {
+        "tw": "冬日先祖斗篷",
+        "cn": "冬日先祖斗篷",
+        "en": "Winter Ancestor Cape",
+        "ja": "冬編む先祖のケープ",
+        "ko": "겨울 선조 망토"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc41-dfd1f8d2e263380230e4673167beea7e.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc42": {
+      "name": {
+        "tw": "雪花頭飾",
+        "cn": "雪花头饰",
+        "en": "Snowflake Hair Accessory",
+        "ja": "聖なる雪花アクセサリー",
+        "ko": "눈송이 액세서리"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc42-01653601cddc7cb3cd9a02bd81cba854.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc73": {
+      "name": {
+        "tw": "光遇球賽套組",
+        "cn": "光遇球赛套装",
+        "en": "Tournament Skyball Set",
+        "ja": "聖なるSkyボール&amp;ゴールセット",
+        "ko": "Sky 공놀이 경기 세트"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc73-ab23fee1b5ec3879ede65f5ce5eb010d.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ]
+    },
+    "xsolla.sky.snc76": {
+      "name": {
+        "tw": "暖洋洋雪怪斗篷",
+        "cn": "暖洋洋雪怪斗篷",
+        "en": "Cozy Hermit Cape",
+        "ja": "隠者のぬくもりケープ",
+        "ko": "포근한 은둔자 망토"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc76-374d01539151a5b2fef24a11a3564f3f.png",
+      "first": "2026-12-18",
+      "last": "2026-12-18",
+      "appearances": [
+        [
+          "2026-12-18",
           null
         ]
       ]

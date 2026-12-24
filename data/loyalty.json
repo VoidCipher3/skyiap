@@ -118,8 +118,7 @@
           "2026-10-14",
           null
         ]
-      ],
-      "first_seen": "2026-12-24"
+      ]
     },
     "xsolla.sky.xsnc02": {
       "name": {
@@ -138,8 +137,7 @@
           "2026-10-14",
           null
         ]
-      ],
-      "first_seen": "2026-12-24"
+      ]
     },
     "xsolla.sky.xsnc03": {
       "name": {
@@ -158,8 +156,7 @@
           "2026-10-14",
           null
         ]
-      ],
-      "first_seen": "2026-12-24"
+      ]
     },
     "xsolla.sky.xsnc04": {
       "name": {
@@ -178,35 +175,46 @@
           "2026-10-14",
           null
         ]
-      ],
-      "first_seen": "2026-12-24"
+      ]
     }
   },
   "points": {
     "xsolla.sky.xsnc01": [
       [
-        "2026-12-24",
+        "2026-10-14",
         10
       ]
     ],
     "xsolla.sky.xsnc02": [
       [
-        "2026-12-24",
+        "2026-10-14",
         20
       ]
     ],
     "xsolla.sky.xsnc03": [
       [
-        "2026-12-24",
+        "2026-10-14",
         50
       ]
     ],
     "xsolla.sky.xsnc04": [
       [
-        "2026-12-24",
+        "2026-10-14",
         150
       ]
     ]
   },
-  "history": []
+  "history": [
+    {
+      "at": "2026-10-14 15:00:00",
+      "added": [
+        "xsolla.sky.xsnc01",
+        "xsolla.sky.xsnc02",
+        "xsolla.sky.xsnc03",
+        "xsolla.sky.xsnc04"
+      ],
+      "removed": [],
+      "changed": []
+    }
+  ]
 }

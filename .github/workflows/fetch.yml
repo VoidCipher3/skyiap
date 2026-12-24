@@ -55,10 +55,12 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add -f data/
+          # 未上架觀察清單：進 repo，但 . 開頭所以 GitHub Pages 不會發佈
+          if [ -d .watch ]; then git add -f .watch/; fi
           if git diff --staged --quiet; then
             echo "沒有變化，不 commit"
           else
-            git commit -m "chore: update store prices ($(TZ='Asia/Taipei' date -u '+%Y-%m-%d %H:%M'))"
+            git commit -m "chore: update store prices ($(TZ='Asia/Taipei' date '+%Y-%m-%d %H:%M'))"
             git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
             git push
           fi

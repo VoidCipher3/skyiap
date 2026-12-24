@@ -6,6 +6,7 @@
   "footer": "Unofficial project, not affiliated with thatgamecompany. Data from the official store's public API.",
   "tabs": {
     "price": "Prices",
+    "loyalty": "Loyalty Store",
     "diff": "Latest changes",
     "history": "History",
     "tier": "Price tiers",
@@ -24,6 +25,7 @@
     "priciest": "Lowest price (pricey → cheap)",
     "spread": "Regional spread (wide → narrow)",
     "unit": "Price per candle (low → high)",
+    "point": "Cost per point (low → high)",
     "name": "Name",
     "group": "Category"
   },
@@ -56,6 +58,7 @@
   "head": {
     "item": "Item",
     "unit": "Lowest Price/Candle",
+    "point": "Cost/point",
     "min": "Lowest",
     "max": "Highest",
     "spread": "Spread"
@@ -77,6 +80,7 @@
     "gone": "delisted {n}d ago"
   },
   "badges": {
+    "points": "+{n} pts",
     "web_exclusive": "Web exclusive",
     "free": "Free",
     "uses": "{n} uses",
@@ -162,12 +166,57 @@
     "note": "Each row is one US price tier; each cell is the local price of items listed at that point — never summed or averaged. If a tier has several prices, all are shown. Change marks are based on local prices only. \"TBD\" = a tier never seen in any record; \"No bundle listed\" = the tier had no listed item at that point.",
     "fxNote": "Conversions use each point's own exchange-rate snapshot; differences caused only by exchange rates are not marked as changes."
   },
+  "notice": {
+    "tag": "Official",
+    "text": "Your first web store purchase each month comes with 15 bonus candles, and every purchase earns Loyalty Points.",
+    "link": "Official store"
+  },
+  "loyalty": {
+    "points": "{n} pts",
+    "preview": "Preview",
+    "empty": "No reward data yet",
+    "note": "Tick the rewards you want and the planner below finds the cheapest way to earn the points. Point costs come from the official store. Redeemed points are not refunded.",
+    "plan": "Points planner",
+    "planHint": "Candles can be bought repeatedly; every other item counts at most once. When costs are within 1%, the plan with fewer purchases wins.",
+    "have": "Points you have",
+    "region": "Buying region",
+    "scope": "What to buy",
+    "scopeCandles": "Candles only",
+    "scopeAll": "Candles and other items",
+    "pool": "Items to consider (untick what you already own)",
+    "pick": "Tick at least one reward above.",
+    "enough": "You already have enough: {total} pts needed, {left} left after redeeming.",
+    "noPlan": "The items on sale cannot reach the points you need.",
+    "need": "Still needed",
+    "cost": "Estimated cost",
+    "perPoint": "Average per point",
+    "left": "Left after redeeming",
+    "noteCandles": "The official checkout has the final price and points. Unused season candles turn into regular candles when the season ends.",
+    "noteAll": "The official checkout has the final price and points. This mix puts cost first, not necessarily one where you want every item.",
+    "log": "Reward history",
+    "logEmpty": "No changes since tracking began.",
+    "logSum": "{a} added · {r} removed · {c} repriced",
+    "change": "{a} → {b} pts"
+  },
   "version": {
     "title": "Version history",
     "noDate": "Date unknown",
     "empty": "No version history"
   },
   "changelog": [
+    {
+      "v": "2.0",
+      "date": "2026-12-24",
+      "items": [
+        "New Loyalty Store tab: rewards and point costs, points planner, reward history",
+        "Price table shows the points each item earns, with a cost-per-point column and sort",
+        "Items now follow the categories the official store page uses, adding event items that were missed",
+        "Preview videos are back in item details",
+        "A region that fails to load is no longer logged as a price change",
+        "New notice: monthly first-purchase candle bonus",
+        "Larger item lists are now loaded page by page, and incomplete data is never written to the history"
+      ]
+    },
     {
       "v": "1.5",
       "date": "2026-11-08",

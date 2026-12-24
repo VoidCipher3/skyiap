@@ -25,6 +25,8 @@ data/store.json           商品 + 各地區價格（可重建）
 data/store_diff.json      變更、歷史、上架履歷（累積，無法重建）
 data/price_history.json   價格時間線 + 各日匯率快照（累積，無法重建）
 data/desc.{lang}.json     完整說明，前端按語言分別載入
+data/loyalty.json         酬賓商店兌換品、點數與上下架履歷（累積，無法重建）
+.watch/unlisted.json      即將開賣、或 API 有但商城頁沒擺的商品，只放 repo、不進網站
 data/tier_history.json    價位對照紀錄（累積，第一次執行時從既有歷史回填）
 tools/tier_history.py     產生 tier_history.json，只用 Python 標準庫
 CHANGELOG.md              網站版本紀錄
@@ -49,6 +51,8 @@ worker/                   Cloudflare Worker：定時排程 + 密碼手動刷新
 | 分享連結 | 地區、基準幣、排序、搜尋等狀態都寫進網址 |
 | 語言 | tw / cn / en / ja / ko |
 | 價位對照 | 以美區價格級距為列，列出各地區當地價；選兩個時間點對照，可勾選「比較匯率」 |
+| 酬賓點數 | 商品標示可得點數；「每點成本」＝所選地區中最低價 ÷ 點數，可據此排序 |
+| 酬賓商店 | 兌換品與所需點數、點數規劃器、兌換品履歷 |
 | 版本 | 網站版本紀錄，五種語言 |
 
 ---
@@ -71,6 +75,15 @@ worker/                   Cloudflare Worker：定時排程 + 密碼手動刷新
 - `data/tier_history.json` 不存在時，用 `price_history.json` 加上 `store_diff.json`
   的上架區間（`catalog.appearances`）回填；只算當天在架的商品，已下架商品殘留的舊價不會混進來。
 - 腳本失敗不會擋住價格更新（`continue-on-error`）。
+
+## 酬賓商店（v2.0）
+
+- 可得點數讀 API 的 `loyalty_rewards`，兌換所需點數讀 `loyalty_prices`，都不自己推算。
+- 兌換品的 `price` 是佔位價（每件 99.99 美金），不收進資料，也不會混進比價。
+- 要查哪些 group 由商城首頁的 HTML 決定；讀不到就沿用上次的（`store.json` 的 `meta.active_groups`）。
+- 規劃器是最小成本覆蓋：蠟燭可重複買，其他商品最多買一次。
+- `.watch/unlisted.json` 放在 `.` 開頭的資料夾，因為 GitHub Pages 會發佈整個 repo，
+  只有 `.` 或 `_` 開頭的路徑例外。**不要加 `.nojekyll`**，加了這份就會公開在網站上。
 
 ## 版本紀錄
 

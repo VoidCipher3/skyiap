@@ -4,6 +4,7 @@
  *   store.json          商品 + 各地區價格。幣別不在商品裡，統一查 meta.regions
  *   store_diff.json     latest / history / catalog
  *   price_history.json  價格時間線 + 各日匯率快照
+ *   loyalty.json        酬賓商店兌換品、點數與上下架履歷
  *   desc.{lang}.json    完整說明，第一次開明細視窗才載入
  *   assets/i18n/*.json  介面字串
  */
@@ -19,7 +20,8 @@ const DEFAULT_REGIONS = ["TW", "CN", "US", "JP", "KR", "HK"];
 const DEFAULT_BASE = { tw: "TWD", cn: "CNY", en: "USD", ja: "JPY", ko: "KRW" }[LANG] || "USD";
 const BASE_CHOICES = ["TWD", "USD", "JPY", "KRW", "HKD", "CNY", "EUR", "GBP"];
 const STORE_KEY = "sky-price-prefs-v1";
-const TABS = ["price", "diff", "history", "tier", "version"];
+const PLAN_KEY = "sky-loyalty-plan-v1";
+const TABS = ["price", "loyalty", "diff", "history", "tier", "version"];
 
 // ---------------------------------------------------------------- 狀態
 
@@ -31,6 +33,8 @@ let latest = null, changeLog = [], catalog = {}, diffMeta = {};
 let priceHistory = null;
 let tierData = null;               // tier_history.json：價位對照
 let tierPick = { a: null, b: null }; // 價位對照的兩個日期（選項 value：s0…sN / cur）
+let loyalty = null;                // loyalty.json：酬賓商店
+let plan = { targets: [], have: 0, region: "", scope: "candles", skip: [] }; // 點數規劃器
 let descriptions = null;           // desc.{lang}.json，延遲載入
 let selectedRegions = new Set(DEFAULT_REGIONS);
 let activeGroup = "";
@@ -201,6 +205,20 @@ function fmtMoney(amount, currency, display = "code") {
   return NUM_FMT[key].format(amount);
 }
 
+/** 單價專用：台幣、日圓這類平常不顯示小數的幣別，每點 29.8 和 30.0 的差別要看得到。 */
+const RATE_FMT = {};
+function fmtRate(amount, currency) {
+  if (!RATE_FMT[currency]) {
+    const locale = { tw: "zh-Hant", cn: "zh-Hans", ja: "ja", ko: "ko" }[LANG] || "en";
+    const digits = ZERO_DECIMAL.includes(currency) ? 1 : 3;
+    RATE_FMT[currency] = new Intl.NumberFormat(locale, {
+      style: "currency", currency, currencyDisplay: "symbol",
+      minimumFractionDigits: digits, maximumFractionDigits: digits,
+    });
+  }
+  return RATE_FMT[currency].format(amount);
+}
+
 // ---------------------------------------------------------------- 每列的計算
 
 const orderedRegions = () => regions.filter(c => selectedRegions.has(c));
@@ -223,8 +241,11 @@ function computeRow(item) {
   const max = usable.length ? Math.max(...usable.map(c => c.converted)) : null;
   const spread = (min != null && max > 0 && min > 0) ? Number((max / min - 1).toFixed(4)): null;
   const candles = item.candles || null;
+  const points = item.points || null;
   return { cells, min, max, spread, base, candles,
-           unit: (candles && min != null) ? Number((min / candles).toFixed(2)) : null };
+           unit: (candles && min != null) ? Number((min / candles).toFixed(2)) : null,
+           points, perPoint: (points && min != null) ? min / points : null,
+           minCode: usable.find(c => c.converted === min)?.code || "" };
 }
 
 // ---------------------------------------------------------------- 篩選 / 排序
@@ -263,9 +284,11 @@ function sortItems(rows) {
       }
       case "spread":
         return (b.row.spread ?? -1) - (a.row.spread ?? -1) || byName(a, b);
-      case "unit": {
-        // 沒有蠟燭數的一律沉底，不然會跟有單價的混在一起看不出名堂
-        const au = a.row.unit, bu = b.row.unit;
+      case "unit":
+      case "point": {
+        // 沒有蠟燭數／點數的一律沉底，不然會跟有單價的混在一起看不出名堂
+        const key = mode === "unit" ? "unit" : "perPoint";
+        const au = a.row[key], bu = b.row[key];
         if (au == null && bu == null) return byName(a, b);
         if (au == null) return 1;
         if (bu == null) return -1;
@@ -335,6 +358,7 @@ function itemBadges(item) {
   for (const code of item.labels || []) {
     out.push(`<span class="badge badge-label">${esc(t(`badges.${code}`) === `badges.${code}` ? code : t(`badges.${code}`))}</span>`);
   }
+  if (item.points) out.push(`<span class="badge badge-points">${esc(t("badges.points", { n: item.points }))}</span>`);
   if (item.free) out.push(`<span class="badge badge-free">${esc(t("badges.free"))}</span>`);
   if (item.uses > 1) out.push(`<span class="badge">${esc(t("badges.uses", { n: item.uses }))}</span>`);
   if (item.switch_note) {
@@ -368,18 +392,21 @@ function renderPriceTable() {
   const base = $("baseCurrency").value;
   const showConverted = mode === "converted" && hasRates();
   const showUnit = showConverted && filtered.some(it => it.candles);
+  const showPoint = showConverted && filtered.some(it => it.points);
 
   // 每燭單價排在商品後面、各地區之前：它是「哪個划算」的答案，
   // 放最後會被 37 欄地區擠到要橫向捲動才看得到
   const heads = [t("head.item")];
   if (showUnit) heads.push(t("head.unit"));
+  if (showPoint) heads.push(t("head.point"));
+  const nUnit = heads.length - 1;           // 商品後面有幾欄是「單價」類的摘要欄
   heads.push(...selected.map(regionShort));
   if (showConverted) heads.push(t("head.min"), t("head.max"), t("head.spread"));
 
   const sorted = sortItems(filtered);
   let html = `<table class="responsive-table price-table"><thead><tr>${
     heads.map((h, i) => {
-      const cls = i === 0 ? ' class="col-item"' : (showUnit && i === 1 ? ' class="unit-col"' : "");
+      const cls = i === 0 ? ' class="col-item"' : (i <= nUnit ? ' class="unit-col"' : "");
       return `<th${cls}>${esc(h)}</th>`;
     }).join("")}</tr></thead><tbody>`;
 
@@ -408,6 +435,14 @@ function renderPriceTable() {
         row.unit != null
           ? `<div class="price-main">${esc(fmtMoney(row.unit, base, "symbol"))}</div>
              <div class="price-sub">${esc(row.candles)}${item.candle_type === "bonus" ? "+" : ""}</div>`
+          : '<span class="dash">—</span>'}</td>`);
+    }
+
+    if (showPoint) {
+      cells.push(`<td class="price-cell unit" data-label="${esc(t("head.point"))}">${
+        row.perPoint != null
+          ? `<div class="price-main">${esc(fmtRate(row.perPoint, base))}</div>
+             <div class="price-sub">${esc(row.minCode)}</div>`
           : '<span class="dash">—</span>'}</td>`);
     }
 
@@ -454,6 +489,206 @@ function renderPriceTable() {
   if (showConverted && r?.source) line += ` · ${t("rateNote", { date: (r.date || "").slice(0, 16), src: r.source })}`;
   else if (mode === "converted" && !hasRates()) line += ` · ${t("rateMissing")}`;
   $("dataMeta").textContent = line;
+}
+
+// ---------------------------------------------------------------- 酬賓商店
+
+const rewards = () => loyalty?.items || [];
+const isCandle = (it) => it.candle_type === "regular" || it.candle_type === "season";
+
+function loadPlan() {
+  try {
+    const s = JSON.parse(localStorage.getItem(PLAN_KEY) || "{}");
+    if (Array.isArray(s.targets)) plan.targets = s.targets;
+    if (Array.isArray(s.skip)) plan.skip = s.skip;
+    plan.have = clampPoints(s.have);
+    if (typeof s.region === "string") plan.region = s.region;
+    if (s.scope === "all") plan.scope = "all";
+  } catch { /* 壞了就用預設 */ }
+}
+function savePlan() {
+  try { localStorage.setItem(PLAN_KEY, JSON.stringify(plan)); } catch { /* 無痕模式寫不進去，忽略 */ }
+}
+function clampPoints(v) {
+  const n = Math.floor(Number(v));
+  return Number.isFinite(n) ? Math.min(99999, Math.max(0, n)) : 0;
+}
+
+/**
+ * 湊到至少 need 點的省錢買法。cost 用最小貨幣單位的整數，避免小數誤差。
+ *
+ * 先求最低花費，再從「貴不到 1%」的買法裡挑購買次數最少的——不然會為了省
+ * 0.37 美金，建議把最小包蠟燭買 42 次。
+ *
+ * row[j] = 湊到「至少 j 點」的最佳解，超過的部分併進 max(0, j - 點數)。
+ * 只能買一次的由大到小掃，可以重複買的由小到大掃。
+ */
+const PLAN_SLACK = 0.01;
+function cheapestPlan(pool, need) {
+  const start = { cost: 0, count: 0, prev: null, item: null };
+  const better = (a, b) => !b || a.cost < b.cost || (a.cost === b.cost && a.count < b.count);
+  const step = (from, p) => from && { cost: from.cost + p.cost, count: from.count + 1, prev: from, item: p.item };
+  const once = pool.filter(x => !x.repeat), many = pool.filter(x => x.repeat);
+
+  const row = new Array(need + 1).fill(null);
+  row[0] = start;
+  const relax = (j, p) => {
+    const n = step(row[Math.max(0, j - p.points)], p);
+    if (n && better(n, row[j])) row[j] = n;
+  };
+  for (const p of once) for (let j = need; j >= 1; j--) relax(j, p);
+  for (const p of many) for (let j = 1; j <= need; j++) relax(j, p);
+  let best = row[need];
+  if (!best) return null;
+
+  // 第二輪多一維「最多買幾次」：grid[k][j]。量太大就略過，直接用最低花費那組
+  const K = best.count, limit = best.cost * (1 + PLAN_SLACK);
+  if (K > 1 && K * need * pool.length <= 2e7) {
+    const grid = Array.from({ length: K + 1 }, () => {
+      const g = new Array(need + 1).fill(null); g[0] = start; return g;
+    });
+    const relaxK = (k, j, p) => {
+      const n = step(grid[k - 1][Math.max(0, j - p.points)], p);
+      if (n && better(n, grid[k][j])) grid[k][j] = n;
+    };
+    for (const p of once) for (let k = K; k >= 1; k--) for (let j = need; j >= 1; j--) relaxK(k, j, p);
+    for (const p of many) for (let k = 1; k <= K; k++) for (let j = 1; j <= need; j++) relaxK(k, j, p);
+    const hit = grid.find(g => g[need] && g[need].cost <= limit);
+    if (hit) best = hit[need];
+  }
+  const picked = new Map();
+  for (let n = best; n.item; n = n.prev) picked.set(n.item, (picked.get(n.item) || 0) + 1);
+  return { cost: best.cost, picked };
+}
+
+function planCandidates() {
+  const r = plan.region;
+  return items.filter(it => it.points > 0 && Number.isInteger(it.points)
+    && it.prices?.[r] > 0 && !(it.blocked || []).includes(r)
+    && (plan.scope === "all" || isCandle(it)));
+}
+
+function renderRewards() {
+  $("rewardGrid").innerHTML = rewards().length ? rewards().map(it => {
+    const on = plan.targets.includes(it.sku);
+    const life = lifeText(it);
+    const desc = it.desc?.[LANG] || it.desc?.en || "";
+    return `<label class="reward${on ? " on" : ""}">
+      <input type="checkbox" data-reward="${esc(it.sku)}"${on ? " checked" : ""}>
+      ${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ""}
+      <span class="reward-name">${esc(nameOf(it))}</span>
+      <span class="reward-points">${esc(t("loyalty.points", { n: it.points }))}</span>
+      ${desc ? `<span class="reward-desc">${esc(desc)}</span>` : ""}
+      <span class="item-sub"><span>${esc(periodText(it))}</span>${
+        life ? `<span class="life-tag">${esc(life)}</span>` : ""}${
+        /^https:/.test(it.preview || "") ? `<a href="${esc(it.preview)}" target="_blank" rel="noopener noreferrer">${esc(t("loyalty.preview"))}</a>` : ""}</span>
+    </label>`;
+  }).join("") : `<div class="empty-table">${esc(t("loyalty.empty"))}</div>`;
+  $("rewardGrid").querySelectorAll("[data-reward]").forEach(el => {
+    el.onchange = () => {
+      const sku = el.dataset.reward;
+      plan.targets = el.checked ? [...plan.targets, sku] : plan.targets.filter(x => x !== sku);
+      el.closest(".reward").classList.toggle("on", el.checked);
+      savePlan(); renderPlanResult();
+    };
+  });
+}
+
+function renderPlanControls() {
+  const codes = regions;
+  if (!codes.includes(plan.region)) {
+    plan.region = codes.find(c => currencyOf(c) === DEFAULT_BASE) || codes[0] || "";
+  }
+  $("planRegion").innerHTML = codes.map(c =>
+    `<option value="${esc(c)}">${esc(regionName(c))} (${esc(currencyOf(c))})</option>`).join("");
+  $("planRegion").value = plan.region;
+  $("planScope").value = plan.scope;
+  if (document.activeElement !== $("planHave")) $("planHave").value = plan.have;
+}
+
+function renderPlanPool() {
+  const once = plan.scope === "all" ? planCandidates().filter(it => !isCandle(it)) : [];
+  $("planPoolBox").classList.toggle("hidden", !once.length);
+  $("planPool").innerHTML = once.map(it => `<label class="meta">
+    <input type="checkbox" data-pool="${esc(it.sku)}"${plan.skip.includes(it.sku) ? "" : " checked"}>
+    ${esc(nameOf(it))} · ${esc(t("loyalty.points", { n: it.points }))}</label>`).join("");
+  $("planPool").querySelectorAll("[data-pool]").forEach(el => {
+    el.onchange = () => {
+      const sku = el.dataset.pool;
+      plan.skip = el.checked ? plan.skip.filter(x => x !== sku) : [...plan.skip, sku];
+      savePlan(); renderPlanResult();
+    };
+  });
+}
+
+function renderPlanResult() {
+  const box = $("planResult");
+  const say = (s) => { box.innerHTML = `<p class="meta">${esc(s)}</p>`; };
+  const picked = rewards().filter(it => plan.targets.includes(it.sku));
+  if (!picked.length) return say(t("loyalty.pick"));
+  const total = picked.reduce((s, it) => s + it.points, 0);
+  const need = Math.ceil(total - plan.have);
+  if (need <= 0) return say(t("loyalty.enough", { total, left: plan.have - total }));
+
+  const cur = currencyOf(plan.region);
+  // 一般蠟燭排前面：同價同點數時優先推薦，不受季節限制
+  const pool = planCandidates()
+    .filter(it => isCandle(it) || !plan.skip.includes(it.sku))
+    .sort((a, b) => (b.candle_type === "regular") - (a.candle_type === "regular"))
+    .map(item => ({ item, points: item.points, repeat: isCandle(item),
+                    cost: Math.round(item.prices[plan.region] * 100) }));
+  const best = cheapestPlan(pool, need);
+  if (!best) return say(t("loyalty.noPlan"));
+
+  const cost = best.cost / 100;
+  const rows = [...best.picked].sort((a, b) => b[0].points - a[0].points);
+  const got = rows.reduce((s, [it, n]) => s + it.points * n, 0);
+  const base = $("baseCurrency").value;
+  const conv = base && base !== cur ? convert(cost, cur, base) : null;
+  box.innerHTML = `
+    <div class="plan-sum">
+      <div><span>${esc(t("loyalty.need"))}</span><b>${esc(t("loyalty.points", { n: need }))}</b></div>
+      <div><span>${esc(t("loyalty.cost"))}</span><b>${esc(fmtMoney(cost, cur, "code"))}</b>${
+        conv != null ? `<small>≈ ${esc(fmtMoney(conv, base, "code"))}</small>` : ""}</div>
+      <div><span>${esc(t("loyalty.perPoint"))}</span><b>${esc(fmtRate(cost / got, cur))}</b></div>
+      <div><span>${esc(t("loyalty.left"))}</span><b>${esc(t("loyalty.points", { n: plan.have + got - total }))}</b></div>
+    </div>
+    <ul class="diff-list plan-list">${rows.map(([it, n]) => `<li><div class="diff-line">
+      ${it.image ? `<img class="diff-img" src="${esc(it.image)}" alt="" loading="lazy">` : ""}
+      <div class="diff-text"><div class="diff-name">${esc(nameOf(it))} × ${n}</div>
+        <div class="diff-time">${esc(fmtMoney(it.prices[plan.region] * n, cur, "code"))} · ${esc(t("badges.points", { n: it.points * n }))}</div>
+      </div></div></li>`).join("")}</ul>
+    <p class="meta">${esc(t(plan.scope === "all" ? "loyalty.noteAll" : "loyalty.noteCandles"))}</p>`;
+}
+
+function renderRewardLog() {
+  const names = loyalty?.catalog || {};
+  const row = (sku, text, cls = "") => {
+    const c = names[sku] || { sku };
+    return `<li><div class="diff-line">${c.image ? `<img class="diff-img" src="${esc(c.image)}" alt="" loading="lazy">` : ""}
+      <div class="diff-text"><div class="diff-name">${esc(nameOf(c) || sku)}<span class="diff-suffix">${esc(text)}</span></div>${cls}</div></div></li>`;
+  };
+  const list = loyalty?.history || [];
+  $("rewardLog").innerHTML = list.length ? list.map((h, i) => `
+    <details class="history-item"${i === 0 ? " open" : ""}>
+      <summary><span class="history-time">${esc(h.at)}</span>
+        <span class="history-sum">${esc(t("loyalty.logSum", { a: h.added.length, r: h.removed.length, c: h.changed.length }))}</span></summary>
+      <div class="history-body"><ul class="diff-list">${
+        h.added.map(s => row(s, t("isNew"))).join("")}${
+        h.removed.map(s => row(s, t("gone"))).join("")}${
+        h.changed.map(([s, a, b]) => row(s, "",
+          `<div class="diff-changes"><span class="chg ${b > a ? "up" : "down"}">${esc(t("loyalty.change", { a, b }))}</span></div>`)).join("")
+      }</ul></div>
+    </details>`).join("") : `<p class="meta">${esc(t("loyalty.logEmpty"))}</p>`;
+}
+
+function renderLoyalty() {
+  $("dataMeta").textContent = loyalty?.meta?.fetched ? t("updated", { t: loyalty.meta.fetched }) : "";
+  renderRewards();
+  renderPlanControls();
+  renderPlanPool();
+  renderPlanResult();
+  renderRewardLog();
 }
 
 // ---------------------------------------------------------------- 變更 / 歷史
@@ -940,6 +1175,7 @@ function renderTab() {
   if (tab === "price") renderPriceTable();
   else if (tab === "diff") renderDiff();
   else if (tab === "tier") renderTierTable();
+  else if (tab === "loyalty") renderLoyalty();
   else if (tab === "version") renderVersion();
   else renderHistory();
 }
@@ -965,6 +1201,18 @@ function applyStaticText() {
   $("disclaimer").textContent = t("disclaimer");
   $("siteFooter").textContent = t("footer");
   $("tabPrice").textContent = t("tabs.price");
+  $("tabLoyalty").textContent = t("tabs.loyalty");
+  $("noticeTag").textContent = t("notice.tag");
+  $("noticeText").textContent = t("notice.text");
+  $("noticeLink").textContent = t("notice.link");
+  for (const [id, key] of [["loyaltyNote", "note"], ["planH", "plan"], ["planHint", "planHint"],
+                           ["planHaveLabel", "have"], ["planRegionLabel", "region"],
+                           ["planScopeLabel", "scope"], ["planPoolH", "pool"], ["rewardLogH", "log"]]) {
+    $(id).textContent = t(`loyalty.${key}`);
+  }
+  $("planScope").querySelectorAll("option").forEach(o => {
+    o.textContent = t(o.value === "all" ? "loyalty.scopeAll" : "loyalty.scopeCandles");
+  });
   $("tabDiff").textContent = t("tabs.diff");
   $("tabHistory").textContent = t("tabs.history");
   $("tabTier").textContent = t("tabs.tier");
@@ -1037,11 +1285,12 @@ async function fetchJson(name) {
 async function loadAll() {
   setMsg("…");
   try {
-    const [s, d, h, th] = await Promise.all([
+    const [s, d, h, th, ly] = await Promise.all([
       fetchJson("store"),
       fetchJson("store_diff").catch(() => ({})),
       fetchJson("price_history").catch(() => null),
       fetchJson("tier_history").catch(() => null),
+      fetchJson("loyalty").catch(() => null),
     ]);
     if (s.schema && s.schema !== SCHEMA) {
       setMsg(`⚠ data schema ${s.schema} ≠ app schema ${SCHEMA}`);
@@ -1055,6 +1304,7 @@ async function loadAll() {
     diffMeta = d?.meta || {};
     priceHistory = h;
     tierData = th;
+    loyalty = ly || loyalty;
     renderTierOptions();
 
     const available = new Set(regions);
@@ -1092,9 +1342,14 @@ async function init() {
 
   applyStaticText();
   loadPrefs();
+  loadPlan();
   setTab(tab);
 
   $("tabPrice").onclick = () => setTab("price");
+  $("tabLoyalty").onclick = () => setTab("loyalty");
+  $("planHave").oninput = () => { plan.have = clampPoints($("planHave").value); savePlan(); renderPlanResult(); };
+  $("planRegion").onchange = () => { plan.region = $("planRegion").value; savePlan(); renderPlanPool(); renderPlanResult(); };
+  $("planScope").onchange = () => { plan.scope = $("planScope").value; savePlan(); renderPlanPool(); renderPlanResult(); };
   $("tabDiff").onclick = () => setTab("diff");
   $("tabHistory").onclick = () => setTab("history");
   $("tabTier").onclick = () => setTab("tier");

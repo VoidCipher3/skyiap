@@ -25,6 +25,12 @@
   <h1 id="pageTitle"></h1>
   <div class="hint" id="hint"></div>
 
+  <aside class="notice">
+    <strong id="noticeTag"></strong>
+    <span id="noticeText"></span>
+    <a id="noticeLink" href="https://store.thatskygame.com/" target="_blank" rel="noopener noreferrer"></a>
+  </aside>
+
   <section class="card">
     <p id="fetchMeta" class="meta"></p>
     <p id="msg"></p>
@@ -38,6 +44,7 @@
   <section class="card">
     <div class="row tab-bar">
       <button id="tabPrice" class="active-tab" type="button"></button>
+      <button id="tabLoyalty" type="button"></button>
       <button id="tabDiff" type="button"></button>
       <button id="tabHistory" type="button"></button>
       <button id="tabTier" type="button"></button>
@@ -71,6 +78,7 @@
             <option value="priciest"></option>
             <option value="spread"></option>
             <option value="unit"></option>
+            <option value="point"></option>
             <option value="name"></option>
             <option value="group"></option>
           </select>
@@ -96,6 +104,39 @@
 
     <div id="panelPrice">
       <div class="table-wrap" id="priceTableWrap"></div>
+    </div>
+
+    <div id="panelLoyalty" class="hidden">
+      <p id="loyaltyNote" class="meta loyalty-note"></p>
+      <div id="rewardGrid" class="reward-grid"></div>
+
+      <h3 id="planH" class="section-h"></h3>
+      <p id="planHint" class="meta"></p>
+      <div class="control-grid">
+        <label class="control-field">
+          <span id="planHaveLabel"></span>
+          <input type="number" id="planHave" min="0" max="99999" step="1" inputmode="numeric">
+        </label>
+        <label class="control-field">
+          <span id="planRegionLabel"></span>
+          <select id="planRegion"></select>
+        </label>
+        <label class="control-field">
+          <span id="planScopeLabel"></span>
+          <select id="planScope">
+            <option value="candles"></option>
+            <option value="all"></option>
+          </select>
+        </label>
+      </div>
+      <details id="planPoolBox" class="point-details hidden">
+        <summary id="planPoolH"></summary>
+        <div id="planPool" class="plan-pool"></div>
+      </details>
+      <div id="planResult" class="plan-result" aria-live="polite"></div>
+
+      <h3 id="rewardLogH" class="section-h"></h3>
+      <div id="rewardLog"></div>
     </div>
 
     <div id="panelDiff" class="hidden">

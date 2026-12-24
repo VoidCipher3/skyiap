@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "site_groups": [
+    "global_deer_shop",
+    "old_retired_event",
+    "global_fashion",
+    "global_music",
+    "global_daysoflove",
+    "global_office_shop",
+    "global_feast_storefronts",
+    "global_personality_storefronts",
+    "global_competition",
+    "global_daysoffortune",
+    "global_bloom",
+    "global_nature_2026",
+    "global_treasure",
+    "global_skyfest",
+    "global_rainbow",
+    "season_31_start_shop",
+    "global_summer",
+    "season_31_end_shop",
+    "events_active_2",
+    "global_moonlight",
+    "global_loyalty",
+    "global_cafe",
+    "events_inactive",
+    "global_halloween",
+    "events_active_1",
+    "evergreen",
+    "candles",
+    "seasons",
+    "event2",
+    "general",
+    "events"
+  ],
+  "items": [
+    {
+      "sku": "xsolla.sky.snc184",
+      "status": "upcoming",
+      "name": "藍色束帽",
+      "image": "https://sky.thatg.co/xsolla/snc184-90eb843cd07f835cccedcf61aab64994.png",
+      "groups": [
+        "events",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc185",
+      "status": "upcoming",
+      "name": "紫框眼鏡",
+      "image": "https://sky.thatg.co/xsolla/snc185-b404b8ca4dee1872f029e0af9437b198.png",
+      "groups": [
+        "events",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc186",
+      "status": "upcoming",
+      "name": "毛茸綠折耳",
+      "image": "https://sky.thatg.co/xsolla/snc186-8e8737312186bce008a54a383b51635f.png",
+      "groups": [
+        "events",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc187",
+      "status": "upcoming",
+      "name": "黃筆刷髮帶",
+      "image": "https://sky.thatg.co/xsolla/snc187-b718d13dbb902a669fc28e2f955a6aac.png",
+      "groups": [
+        "events",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc227",
+      "status": "upcoming",
+      "name": "蔚藍領口與領帶",
+      "image": "https://sky.thatg.co/xsolla/snc227-6b84bc01023c2d64072ee6c89959bc23.png",
+      "groups": [
+        "events_inactive",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc228",
+      "status": "upcoming",
+      "name": "翠綠蝶翼耳環",
+      "image": "https://sky.thatg.co/xsolla/snc228-737ad747a6b61592e964469a328bf7ab.png",
+      "groups": [
+        "events_inactive",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc229",
+      "status": "upcoming",
+      "name": "淺紫粗眉與鬍鬚",
+      "image": "https://sky.thatg.co/xsolla/snc229-e5b83164a60ab5567385ad17a925b762.png",
+      "groups": [
+        "events_inactive",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc230",
+      "status": "upcoming",
+      "name": "逐星軟墊沙發",
+      "image": "https://sky.thatg.co/xsolla/snc230-a39032f886a697804ab21d4e9825f75d.png",
+      "groups": [
+        "events_inactive",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 14.99,
+      "points_reward": 15,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "sku": "xsolla.sky.snc231",
+      "status": "upcoming",
+      "name": "明黃羽毛面具",
+      "image": "https://sky.thatg.co/xsolla/snc231-a3e09b929fc6aedba700258a5440f191.png",
+      "groups": [
+        "events_inactive",
+        "events_active_2",
+        "global_personality_storefronts"
+      ],
+      "usd": 2.99,
+      "points_reward": 3,
+      "points_price": 0,
+      "from": "2027-01-08T00:00:00-08:00",
+      "until": "2027-01-23T00:00:00-08:00",
+      "first_seen": "2026-12-24"
+    }
+  ],
+  "past": [],
+  "updated": "2026-12-24 16:43:07"
+}

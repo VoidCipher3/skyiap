@@ -1,12 +1,28 @@
 {
   "schema": 1,
   "meta": {
-    "fetched": "2026-12-24 16:30:39",
+    "fetched": "2026-12-24 16:43:07",
     "project": "207830",
     "groups": [
       "events",
       "seasons",
       "event2",
+      "evergreen",
+      "candles"
+    ],
+    "group_counts": {
+      "events": 15,
+      "seasons": 7,
+      "event2": 0,
+      "evergreen": 11,
+      "candles": 4,
+      "events_active_1": 17,
+      "global_personality_storefronts": 0
+    },
+    "active_groups": [
+      "events_active_1",
+      "global_personality_storefronts",
+      "seasons",
       "evergreen",
       "candles"
     ],
@@ -393,6 +409,7 @@
         "CO": 49900.0,
         "PE": 44.9
       },
+      "points": 10,
       "candles": 35,
       "candle_type": "regular",
       "switch_note": true
@@ -447,6 +464,7 @@
         "CO": 99900.0,
         "PE": 89.9
       },
+      "points": 20,
       "candles": 72,
       "candle_type": "regular",
       "switch_note": true
@@ -501,6 +519,7 @@
         "CO": 24900.0,
         "PE": 22.9
       },
+      "points": 5,
       "candles": 15,
       "candle_type": "regular",
       "switch_note": true
@@ -555,6 +574,7 @@
         "CO": 229900.0,
         "PE": 229.9
       },
+      "points": 50,
       "candles": 190,
       "candle_type": "regular",
       "switch_note": true
@@ -610,7 +630,8 @@
         "PE": 29.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 7
     },
     {
       "sku": "xsolla.sky.snc101",
@@ -663,7 +684,8 @@
         "PE": 29.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 7
     },
     {
       "sku": "xsolla.sky.snc102",
@@ -716,7 +738,8 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc137",
@@ -769,7 +792,8 @@
         "PE": 49.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 12
     },
     {
       "sku": "xsolla.sky.snc138",
@@ -822,7 +846,8 @@
         "PE": 89.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 20
     },
     {
       "sku": "xsolla.sky.snc17",
@@ -875,7 +900,8 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc172",
@@ -928,7 +954,8 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc173",
@@ -981,7 +1008,8 @@
         "PE": 29.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 7
     },
     {
       "sku": "xsolla.sky.snc174",
@@ -1034,7 +1062,8 @@
         "PE": 9.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 2
     },
     {
       "sku": "xsolla.sky.snc18",
@@ -1087,7 +1116,116 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
+    },
+    {
+      "sku": "xsolla.sky.snc223",
+      "name": {
+        "tw": "奇幻冬日配件",
+        "cn": "奇幻冬日饰品",
+        "en": "Wondrous Winter Adornment",
+        "ja": "神秘の冬編む装具",
+        "ko": "놀라운 겨울 장식"
+      },
+      "image": "https://sky.thatg.co/xsolla/snc223-646be90368743b1bfd4f004a65c92a2f.png",
+      "group": "events",
+      "prices": {
+        "TW": 490.0,
+        "HK": 118.0,
+        "CN": 98.0,
+        "JP": 1950.0,
+        "KR": 25000.0,
+        "SG": 19.98,
+        "MY": 69.9,
+        "TH": 499.0,
+        "VN": 499000.0,
+        "PH": 999.0,
+        "ID": 299000.0,
+        "IN": 1499.0,
+        "US": 14.99,
+        "CA": 19.99,
+        "MX": 299.0,
+        "GB": 14.99,
+        "DE": 17.99,
+        "CH": 14.0,
+        "PL": 69.99,
+        "CZ": 399.0,
+        "SE": 199.0,
+        "NO": 199.0,
+        "DK": 129.0,
+        "RU": 1290.0,
+        "UA": 800.0,
+        "TR": 799.99,
+        "SA": 59.99,
+        "AE": 59.99,
+        "IL": 49.9,
+        "EG": 799.99,
+        "ZA": 299.99,
+        "AU": 22.99,
+        "NZ": 29.99,
+        "BR": 99.9,
+        "CL": 17990.0,
+        "CO": 69900.0,
+        "PE": 69.9
+      },
+      "from": "2026-12-18T00:00:00-08:00",
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
+    },
+    {
+      "sku": "xsolla.sky.snc224",
+      "name": {
+        "tw": "奇幻冬日雪花",
+        "cn": "奇幻冬日雪花",
+        "en": "Wondrous Winter Snowflake ",
+        "ja": "神秘の冬編む雪花",
+        "ko": "놀라운 겨울 눈송이"
+      },
+      "image": "https://sky.thatg.co/xsolla/snc224-7f5309ffee3287cb0cf1c275b539a79a.png",
+      "group": "events",
+      "prices": {
+        "TW": 320.0,
+        "HK": 88.0,
+        "CN": 68.0,
+        "JP": 1300.0,
+        "KR": 17000.0,
+        "SG": 14.98,
+        "MY": 49.9,
+        "TH": 399.0,
+        "VN": 299000.0,
+        "PH": 599.0,
+        "ID": 199000.0,
+        "IN": 999.0,
+        "US": 9.99,
+        "CA": 12.99,
+        "MX": 199.0,
+        "GB": 9.99,
+        "DE": 9.99,
+        "CH": 9.0,
+        "PL": 49.99,
+        "CZ": 249.0,
+        "SE": 129.0,
+        "NO": 129.0,
+        "DK": 89.0,
+        "RU": 899.0,
+        "UA": 540.0,
+        "TR": 499.99,
+        "SA": 39.99,
+        "AE": 39.99,
+        "IL": 29.9,
+        "EG": 499.99,
+        "ZA": 199.99,
+        "AU": 14.99,
+        "NZ": 19.99,
+        "BR": 59.9,
+        "CL": 9990.0,
+        "CO": 49900.0,
+        "PE": 44.9
+      },
+      "from": "2026-12-18T00:00:00-08:00",
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 10
     },
     {
       "sku": "xsolla.sky.snc40",
@@ -1140,7 +1278,8 @@
         "PE": 44.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 10
     },
     {
       "sku": "xsolla.sky.snc41",
@@ -1193,7 +1332,8 @@
         "PE": 44.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 10
     },
     {
       "sku": "xsolla.sky.snc42",
@@ -1246,7 +1386,8 @@
         "PE": 9.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 2
     },
     {
       "sku": "xsolla.sky.snc73",
@@ -1299,7 +1440,8 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc76",
@@ -1352,7 +1494,8 @@
         "PE": 69.9
       },
       "from": "2026-12-18T00:00:00-08:00",
-      "until": "2027-01-08T00:00:00-08:00"
+      "until": "2027-01-08T00:00:00-08:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc100",
@@ -1404,7 +1547,9 @@
         "CO": 49900.0,
         "PE": 44.9
       },
-      "from": "2023-11-27T00:00:00-08:00"
+      "from": "2023-11-27T00:00:00-08:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/03d89ec025bbfb55d825cd65d924ea18.mp4#t=0.01",
+      "points": 10
     },
     {
       "sku": "xsolla.sky.snc159",
@@ -1456,7 +1601,9 @@
         "CO": 119900.0,
         "PE": 99.9
       },
-      "from": "2025-09-06T00:00:00-07:00"
+      "from": "2025-09-06T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/cfc5fd68a026c54c22f14572d38bbc10.mp4#t=0.01",
+      "points": 25
     },
     {
       "sku": "xsolla.sky.snc206",
@@ -1508,7 +1655,9 @@
         "CO": 14900.0,
         "PE": 12.9
       },
-      "from": "2026-07-17T00:00:00-07:00"
+      "from": "2026-07-17T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/54bc740969b44a8cb34275ed68635224.mp4#t=0.01",
+      "points": 3
     },
     {
       "sku": "xsolla.sky.snc207",
@@ -1560,7 +1709,9 @@
         "CO": 24900.0,
         "PE": 22.9
       },
-      "from": "2026-07-17T00:00:00-07:00"
+      "from": "2026-07-17T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/e7f8af1eb0241b0c964ad333202cf440.mp4#t=0.01",
+      "points": 5
     },
     {
       "sku": "xsolla.sky.snc208",
@@ -1612,7 +1763,8 @@
         "CO": 69900.0,
         "PE": 69.9
       },
-      "from": "2026-07-17T00:00:00-07:00"
+      "from": "2026-07-17T00:00:00-07:00",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc209",
@@ -1664,7 +1816,9 @@
         "CO": 119900.0,
         "PE": 99.9
       },
-      "from": "2026-07-17T00:00:00-07:00"
+      "from": "2026-07-17T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/ebdd463adc2aa64b4809778127eb70eb.mp4#t=0.01",
+      "points": 25
     },
     {
       "sku": "xsolla.sky.snc210",
@@ -1716,7 +1870,9 @@
         "CO": 69900.0,
         "PE": 69.9
       },
-      "from": "2026-08-26T00:00:00-07:00"
+      "from": "2026-08-26T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/467b28922227bc0c7bf084dab4291a5b.mp4#t=0.01",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc220",
@@ -1769,6 +1925,7 @@
         "PE": 69.9
       },
       "from": "2026-11-27T00:00:00-08:00",
+      "points": 15,
       "life": {
         "run": 2,
         "back": "2026-12-08"
@@ -1824,7 +1981,9 @@
         "CO": 119900.0,
         "PE": 99.9
       },
-      "from": "2024-04-10T00:00:00-07:00"
+      "from": "2024-04-10T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/aef6f9c6a1d619f2cf781ab90ec4ed1c.gif",
+      "points": 25
     },
     {
       "sku": "xsolla.sky.snc72",
@@ -1876,7 +2035,9 @@
         "CO": 69900.0,
         "PE": 69.9
       },
-      "from": "2026-05-15T00:00:00-07:00"
+      "from": "2026-05-15T00:00:00-07:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/61a220a376433e23c65347043cf28761.mp4#t=0.01",
+      "points": 15
     },
     {
       "sku": "xsolla.sky.snc99",
@@ -1928,7 +2089,9 @@
         "CO": 49900.0,
         "PE": 44.9
       },
-      "from": "2023-11-27T00:00:00-08:00"
+      "from": "2023-11-27T00:00:00-08:00",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/2fa355ebefe8b2871bda2ea276c5dceb.mp4#t=0.01",
+      "points": 10
     },
     {
       "sku": "xsolla.sky.scdl10",
@@ -1985,6 +2148,7 @@
       "labels": [
         "web_exclusive"
       ],
+      "points": 10,
       "candles": 35,
       "candle_type": "season",
       "switch_note": true,
@@ -2048,6 +2212,7 @@
       "labels": [
         "web_exclusive"
       ],
+      "points": 20,
       "candles": 72,
       "candle_type": "season",
       "switch_note": true,
@@ -2108,6 +2273,7 @@
       },
       "from": "2026-10-16T00:00:00-07:00",
       "until": "2026-12-31T00:00:59-07:00",
+      "points": 5,
       "candles": 15,
       "candle_type": "season",
       "switch_note": true,
@@ -2171,6 +2337,7 @@
       "labels": [
         "web_exclusive"
       ],
+      "points": 50,
       "candles": 190,
       "candle_type": "season",
       "switch_note": true,
@@ -2231,6 +2398,7 @@
       },
       "from": "2026-10-16T00:00:00-07:00",
       "until": "2026-12-31T00:00:59-07:00",
+      "points": 10,
       "switch_note": true,
       "life": {
         "run": 2,
@@ -2289,6 +2457,7 @@
       },
       "from": "2026-10-16T00:00:00-07:00",
       "until": "2026-12-31T00:00:59-07:00",
+      "points": 20,
       "switch_note": true,
       "life": {
         "run": 2,
@@ -2347,6 +2516,7 @@
       },
       "from": "2026-10-16T00:00:00-07:00",
       "until": "2026-12-31T00:00:59-07:00",
+      "points": 10,
       "switch_note": true,
       "life": {
         "run": 2,

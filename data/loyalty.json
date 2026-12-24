@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "meta": {
+    "fetched": "2026-12-24 16:43:07",
+    "groups": [
+      "global_loyalty"
+    ]
+  },
+  "items": [
+    {
+      "sku": "xsolla.sky.xsnc01",
+      "name": {
+        "en": "Sunflower Headband",
+        "tw": "向日葵髮箍",
+        "cn": "向日葵发带",
+        "ja": "ひまわりカチューシャ",
+        "ko": "해바라기 머리띠"
+      },
+      "desc": {
+        "en": "Sunshine will always be on your mind with this summery headband",
+        "tw": "戴上這款夏日風情髮箍，讓陽光常伴你心。",
+        "cn": "有了这款充满夏日气息的发带，阳光将会常驻你心间。",
+        "ja": "鮮やかに咲く元気なお花はいつだって夏を思い出させてくれる",
+        "ko": "머리에 쓰면 마음속이 늘 햇살로 가득해지는 여름 테마 머리띠"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc01-a59d8e21a6ccd4887e591bfff282bfda.png",
+      "points": 10,
+      "from": "2026-10-14T00:00:00-07:00",
+      "until": "",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/ecd3cd7f0efd04417ddad506a836a7c7.mp4#t=0.01"
+    },
+    {
+      "sku": "xsolla.sky.xsnc02",
+      "name": {
+        "en": "Spring Clover Sprout",
+        "tw": "春日幸運草嫩芽",
+        "cn": "幸运节三叶草幼苗",
+        "ja": "春めくクローバー飾り",
+        "ko": "봄 클로버 새싹"
+      },
+      "desc": {
+        "en": "Sprout forth to new adventures",
+        "tw": "萌發新芽，踏上全新的冒險旅程。",
+        "cn": "绿芽初绽，迎接新冒险。",
+        "ja": "春に芽を出すように、新たな冒険の旅へ",
+        "ko": "새로운 모험을 향해 피어난 새싹"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc02-db748b92ffd97c84137317aad0309cae.png",
+      "points": 20,
+      "from": "2026-10-14T00:00:00-07:00",
+      "until": "",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/8d4c4dbb1f8141315ea472a9dedd0fdf.mp4#t=0.01"
+    },
+    {
+      "sku": "xsolla.sky.xsnc03",
+      "name": {
+        "en": "Sunflower Neck Tie",
+        "tw": "向日葵領結",
+        "cn": "向日葵领带",
+        "ja": "ひまわりクロスタイ",
+        "ko": "해바라기 넥타이"
+      },
+      "desc": {
+        "en": "Keep the warmth of summer close to your heart",
+        "tw": "將夏日的溫暖緊貼心房。",
+        "cn": "让夏日的温暖紧贴你的心房。",
+        "ja": "胸元にいつでも夏の陽気をつれて",
+        "ko": "여름의 따스함을 마음 가까이 간직해요."
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc03-4ebf52476eba04317e97fbabf880144f.png",
+      "points": 50,
+      "from": "2026-10-14T00:00:00-07:00",
+      "until": "",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/a44428e79c67eca08677fac06f519efb.mp4#t=0.01"
+    },
+    {
+      "sku": "xsolla.sky.xsnc04",
+      "name": {
+        "en": "Sunflower Dress",
+        "tw": "向日葵洋裝",
+        "cn": "向日葵裙装",
+        "ja": "ひまわりドレス",
+        "ko": "해바라기 드레스"
+      },
+      "desc": {
+        "en": "Enjoy the lightness and elegance of summer in this sunflower dress",
+        "tw": "穿上這件向日葵洋裝，享受夏日的輕盈與優雅。",
+        "cn": "身穿这款向日葵裙装，尽享夏日的轻盈与优雅",
+        "ja": "ひまわりドレスで夏の軽やかさと美しさを全身で感じましょう",
+        "ko": "여름의 산뜻함과 우아함을 만끽할 수 있는 해바라기 드레스"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc04-eb281998f8f54e1a1304764e4860c709.png",
+      "points": 150,
+      "from": "2026-10-14T00:00:00-07:00",
+      "until": "",
+      "preview": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/sitebuilder/366922/fba09e705f1e0f3aa1becaedca21d4c6.mp4#t=0.01"
+    }
+  ],
+  "catalog": {
+    "xsolla.sky.xsnc01": {
+      "name": {
+        "en": "Sunflower Headband",
+        "tw": "向日葵髮箍",
+        "cn": "向日葵发带",
+        "ja": "ひまわりカチューシャ",
+        "ko": "해바라기 머리띠"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc01-a59d8e21a6ccd4887e591bfff282bfda.png",
+      "first": "2026-10-14",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-10-14",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
+    },
+    "xsolla.sky.xsnc02": {
+      "name": {
+        "en": "Spring Clover Sprout",
+        "tw": "春日幸運草嫩芽",
+        "cn": "幸运节三叶草幼苗",
+        "ja": "春めくクローバー飾り",
+        "ko": "봄 클로버 새싹"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc02-db748b92ffd97c84137317aad0309cae.png",
+      "first": "2026-10-14",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-10-14",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
+    },
+    "xsolla.sky.xsnc03": {
+      "name": {
+        "en": "Sunflower Neck Tie",
+        "tw": "向日葵領結",
+        "cn": "向日葵领带",
+        "ja": "ひまわりクロスタイ",
+        "ko": "해바라기 넥타이"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc03-4ebf52476eba04317e97fbabf880144f.png",
+      "first": "2026-10-14",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-10-14",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
+    },
+    "xsolla.sky.xsnc04": {
+      "name": {
+        "en": "Sunflower Dress",
+        "tw": "向日葵洋裝",
+        "cn": "向日葵裙装",
+        "ja": "ひまわりドレス",
+        "ko": "해바라기 드레스"
+      },
+      "group": "loyalty",
+      "image": "https://sky.thatg.co/xsolla/xsnc04-eb281998f8f54e1a1304764e4860c709.png",
+      "first": "2026-10-14",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-10-14",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
+    }
+  },
+  "points": {
+    "xsolla.sky.xsnc01": [
+      [
+        "2026-12-24",
+        10
+      ]
+    ],
+    "xsolla.sky.xsnc02": [
+      [
+        "2026-12-24",
+        20
+      ]
+    ],
+    "xsolla.sky.xsnc03": [
+      [
+        "2026-12-24",
+        50
+      ]
+    ],
+    "xsolla.sky.xsnc04": [
+      [
+        "2026-12-24",
+        150
+      ]
+    ]
+  },
+  "history": []
+}

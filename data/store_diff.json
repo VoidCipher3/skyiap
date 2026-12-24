@@ -1,72 +1,51 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-24 16:30:39",
+    "checked": "2026-12-24 16:43:07",
     "first_run": false,
-    "history_count": 18,
+    "history_count": 19,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-12-18 16:00:52",
+    "at": "2026-12-24 16:43:07",
     "added": [
       {
-        "sku": "xsolla.sky.snc03"
+        "sku": "xsolla.sky.snc223"
       },
       {
-        "sku": "xsolla.sky.snc101"
-      },
-      {
-        "sku": "xsolla.sky.snc102"
-      },
-      {
-        "sku": "xsolla.sky.snc137"
-      },
-      {
-        "sku": "xsolla.sky.snc138"
-      },
-      {
-        "sku": "xsolla.sky.snc17"
-      },
-      {
-        "sku": "xsolla.sky.snc172"
-      },
-      {
-        "sku": "xsolla.sky.snc173"
-      },
-      {
-        "sku": "xsolla.sky.snc174"
-      },
-      {
-        "sku": "xsolla.sky.snc18"
-      },
-      {
-        "sku": "xsolla.sky.snc40"
-      },
-      {
-        "sku": "xsolla.sky.snc41"
-      },
-      {
-        "sku": "xsolla.sky.snc42"
-      },
-      {
-        "sku": "xsolla.sky.snc73"
-      },
-      {
-        "sku": "xsolla.sky.snc76"
+        "sku": "xsolla.sky.snc224"
       }
     ],
     "removed": [],
     "changed": [],
     "n": [
-      15,
+      2,
       0,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-24 16:43:07",
+      "added": [
+        {
+          "sku": "xsolla.sky.snc223"
+        },
+        {
+          "sku": "xsolla.sky.snc224"
+        }
+      ],
+      "removed": [],
+      "changed": [],
+      "n": [
+        2,
+        0,
+        0
+      ]
+    },
     {
       "at": "2026-12-18 16:00:52",
       "added": [
@@ -2680,6 +2659,46 @@
           null
         ]
       ]
+    },
+    "xsolla.sky.snc223": {
+      "name": {
+        "tw": "奇幻冬日配件",
+        "cn": "奇幻冬日饰品",
+        "en": "Wondrous Winter Adornment",
+        "ja": "神秘の冬編む装具",
+        "ko": "놀라운 겨울 장식"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc223-646be90368743b1bfd4f004a65c92a2f.png",
+      "first": "2026-12-18",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
+    },
+    "xsolla.sky.snc224": {
+      "name": {
+        "tw": "奇幻冬日雪花",
+        "cn": "奇幻冬日雪花",
+        "en": "Wondrous Winter Snowflake ",
+        "ja": "神秘の冬編む雪花",
+        "ko": "놀라운 겨울 눈송이"
+      },
+      "group": "events",
+      "image": "https://sky.thatg.co/xsolla/snc224-7f5309ffee3287cb0cf1c275b539a79a.png",
+      "first": "2026-12-18",
+      "last": "2026-12-24",
+      "appearances": [
+        [
+          "2026-12-18",
+          null
+        ]
+      ],
+      "first_seen": "2026-12-24"
     }
   }
 }

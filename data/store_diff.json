@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-24 23:30:41",
+    "checked": "2026-12-25 00:00:36",
     "first_run": false,
     "history_count": 16,
     "history_limit": 200,
@@ -1030,7 +1030,7 @@
       "candles": 35,
       "candle_type": "regular",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1051,7 +1051,7 @@
       "candles": 72,
       "candle_type": "regular",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1072,7 +1072,7 @@
       "candles": 15,
       "candle_type": "regular",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1093,7 +1093,7 @@
       "candles": 190,
       "candle_type": "regular",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1342,7 +1342,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc100-1f863ef4f93c47b21ae57de74b56a380.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1361,7 +1361,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc159-3f7c4b6c9c71433b3a17f4215591e666.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1380,7 +1380,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc70-6c329a772fb68d9d4dffe7726b8ff41d.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1399,7 +1399,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc72-25480f5e72905e7ab352fdf7045dfd1f.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1418,7 +1418,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc99-4a3ed3810cffe481967dd08c325209ab.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1439,7 +1439,7 @@
       "candles": 35,
       "candle_type": "season",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1464,7 +1464,7 @@
       "candles": 72,
       "candle_type": "season",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1489,7 +1489,7 @@
       "candles": 15,
       "candle_type": "season",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1514,7 +1514,7 @@
       "candles": 190,
       "candle_type": "season",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1537,7 +1537,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc206-62dfef640dcbda6ef60796cd81f9854b.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1556,7 +1556,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc207-dd8c447f08d8a2df6add3c726bb8b06c.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1575,7 +1575,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc208-209da1ee5681843d19ba110b000734f0.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1594,7 +1594,7 @@
       "group": "evergreen",
       "image": "https://sky.thatg.co/xsolla/snc209-5d842a53ff1fce42f4285375a2dffdfa.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1613,7 +1613,7 @@
       "group": "seasons",
       "image": "https://sky.thatg.co/xsolla/spassg-dd743d864f9e5572d28d87030ed6f2b9.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1636,7 +1636,7 @@
       "group": "seasons",
       "image": "https://sky.thatg.co/xsolla/spassp3-ff71d2db8bc643d15063c8d331780a96.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1659,7 +1659,7 @@
       "group": "seasons",
       "image": "https://sky.thatg.co/xsolla/spassr-e595920f56354f2e9d4e63175134e56c.png",
       "first": "2026-08-01",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-01",
@@ -1682,7 +1682,7 @@
       "group": "evergreen",
       "image": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/366922/834e896103b4b65d3f800366ee9cc7aa.gif",
       "first": "2026-08-26",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-08-26",
@@ -2366,7 +2366,7 @@
       "group": "evergreen",
       "image": "https://cdn.xsolla.net/merchant-bucket-prod/files/uploaded/366922/2c1b1f62a12496df09433d9861209feb.gif",
       "first": "2026-11-27",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-11-27",
@@ -2385,7 +2385,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc03-41fca0c67aa38af84d4012b4ac0dbb80.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2404,7 +2404,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc101-265c903929406922db642013367bf1c7.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2423,7 +2423,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc102-c5ce2de2febfe56f3560b5dc0e0af2c4.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2442,7 +2442,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc137-3b81ef268fd798ac17da568106526646.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2461,7 +2461,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc138-ade974f119aa064626056c40ec24d164.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2480,7 +2480,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc17-0f020de435122a3372934c93a013c843.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2499,7 +2499,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc172-255a42283e8d8f024eee134014a4890e.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2518,7 +2518,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc173-7f682c9e22bbd1ba64473f04dcf73470.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2537,7 +2537,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc174-7bd214c62f5272317830c03bc8b70fb3.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2556,7 +2556,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc18-c9cfd5ca1e7b3865a90ace6225029be6.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2575,7 +2575,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc40-1381a859fc4635220dc48ca09c0cf713.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2594,7 +2594,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc41-dfd1f8d2e263380230e4673167beea7e.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2613,7 +2613,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc42-01653601cddc7cb3cd9a02bd81cba854.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2632,7 +2632,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc73-ab23fee1b5ec3879ede65f5ce5eb010d.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2651,7 +2651,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc76-374d01539151a5b2fef24a11a3564f3f.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2670,7 +2670,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc223-646be90368743b1bfd4f004a65c92a2f.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",
@@ -2689,7 +2689,7 @@
       "group": "events",
       "image": "https://sky.thatg.co/xsolla/snc224-7f5309ffee3287cb0cf1c275b539a79a.png",
       "first": "2026-12-18",
-      "last": "2026-12-24",
+      "last": "2026-12-25",
       "appearances": [
         [
           "2026-12-18",

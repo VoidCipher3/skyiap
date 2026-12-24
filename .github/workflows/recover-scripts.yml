@@ -1,0 +1,28 @@
+name: Recover secret scripts (one-off)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Encrypt secret scripts
+        env:
+          LIFECYCLE: ${{ secrets.LIFECYCLE }}
+          SCRIPT_FETCH: ${{ secrets.SCRIPT_FETCH }}
+          RECOVERY_PASS: ${{ secrets.RECOVERY_PASS }}
+        run: |
+          set -euo pipefail
+          test -n "$RECOVERY_PASS"
+          mkdir out
+          printf '%s' "$LIFECYCLE"    > out/lifecycle.py
+          printf '%s' "$SCRIPT_FETCH" > out/fetch_store.py
+          tar czf - -C out . | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt \
+            -pass env:RECOVERY_PASS -out scripts.tar.gz.enc
+          rm -rf out
+          ls -l scripts.tar.gz.enc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scripts-enc
+          path: scripts.tar.gz.enc
+          retention-days: 1

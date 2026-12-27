@@ -28,7 +28,10 @@ data/desc.{lang}.json     完整說明，前端按語言分別載入
 data/loyalty.json         酬賓商店兌換品、點數與上下架履歷（累積，無法重建）
 .watch/unlisted.json      即將開賣、或 API 有但商城頁沒擺的商品，只放 repo、不進網站
 data/tier_history.json    價位對照紀錄（累積，第一次執行時從既有歷史回填）
+data/prices.json          tier → 各幣別售價，給 SkyInfo 的禮包頁讀（可重建）
 tools/tier_history.py     產生 tier_history.json，只用 Python 標準庫
+tools/build_prices.py     產生 prices.json，在 tier_history.py 之後執行
+tools/manual_prices.json  手動補的價格，只補商城沒有的格子
 CHANGELOG.md              網站版本紀錄
 worker/                   Cloudflare Worker：定時排程 + 密碼手動刷新
 ```

@@ -36,6 +36,12 @@ jobs:
           SCRIPT_FETCH: ${{ secrets.SCRIPT_FETCH }}
       # 價位對照紀錄。失敗不擋後面的部署與 commit：價格資料照常更新，
       # 只是這次的 tier_history.json 沒有更新（Actions 頁面會標黃）
+
+      # SkyInfo 禮包頁用的價格表。一樣失敗不擋後面，沿用上一版 prices.json
+      - name: Build price table for SkyInfo
+        continue-on-error: true
+        run: python tools/build_prices.py
+        
       - name: Update price-tier history
         continue-on-error: true
         run: python tools/tier_history.py

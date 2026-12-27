@@ -9,3 +9,4 @@ test.py
 scripts/
 .env
 readme_old.txt
+fix_history.py

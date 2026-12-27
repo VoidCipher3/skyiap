@@ -13,3 +13,4 @@ tests/
 data/
 test.py
 scripts/
+fix_history.py

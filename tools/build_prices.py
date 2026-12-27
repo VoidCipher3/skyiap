@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # 遊戲裡有、但 Xsolla 商城沒賣過的 tier（0 = 免費）。遊戲出現新的 tier 時加在這裡
-EXTRA_TIERS = {30}
+EXTRA_TIERS = {0, 30}
 
 # 貨幣符號：當地貨幣會跟美金並排顯示，所以各種「元」都要跟 $ 分得開
 SYMBOLS = {

@@ -1,622 +1,81 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-31 15:00:41",
+    "checked": "2026-12-31 15:30:39",
     "first_run": false,
-    "history_count": 17,
+    "history_count": 18,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2026-12-31 15:00:41",
+    "at": "2026-12-31 15:30:39",
     "added": [],
-    "removed": [],
-    "changed": [
+    "removed": [
       {
-        "sku": "xsolla.sky.scdl10",
-        "changes": [
-          [
-            "AE",
-            39.99,
-            null
-          ],
-          [
-            "AU",
-            14.99,
-            null
-          ],
-          [
-            "BR",
-            59.9,
-            null
-          ],
-          [
-            "CL",
-            9990.0,
-            null
-          ],
-          [
-            "CO",
-            49900.0,
-            null
-          ],
-          [
-            "DK",
-            89.0,
-            null
-          ],
-          [
-            "EG",
-            499.99,
-            null
-          ],
-          [
-            "IL",
-            29.9,
-            null
-          ],
-          [
-            "NO",
-            129.0,
-            null
-          ],
-          [
-            "NZ",
-            19.99,
-            null
-          ],
-          [
-            "PE",
-            44.9,
-            null
-          ],
-          [
-            "RU",
-            899.0,
-            null
-          ],
-          [
-            "SA",
-            39.99,
-            null
-          ],
-          [
-            "TR",
-            499.99,
-            null
-          ],
-          [
-            "UA",
-            540.0,
-            null
-          ],
-          [
-            "ZA",
-            199.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.scdl10"
       },
       {
-        "sku": "xsolla.sky.scdl20",
-        "changes": [
-          [
-            "AE",
-            79.99,
-            null
-          ],
-          [
-            "AU",
-            29.99,
-            null
-          ],
-          [
-            "BR",
-            129.9,
-            null
-          ],
-          [
-            "CL",
-            22990.0,
-            null
-          ],
-          [
-            "CO",
-            99900.0,
-            null
-          ],
-          [
-            "DK",
-            179.0,
-            null
-          ],
-          [
-            "EG",
-            999.99,
-            null
-          ],
-          [
-            "IL",
-            59.9,
-            null
-          ],
-          [
-            "NO",
-            249.0,
-            null
-          ],
-          [
-            "NZ",
-            39.99,
-            null
-          ],
-          [
-            "PE",
-            89.9,
-            null
-          ],
-          [
-            "RU",
-            1790.0,
-            null
-          ],
-          [
-            "SA",
-            89.99,
-            null
-          ],
-          [
-            "TR",
-            999.99,
-            null
-          ],
-          [
-            "UA",
-            1050.0,
-            null
-          ],
-          [
-            "ZA",
-            399.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.scdl20"
       },
       {
-        "sku": "xsolla.sky.scdl5",
-        "changes": [
-          [
-            "AE",
-            19.99,
-            null
-          ],
-          [
-            "AU",
-            7.99,
-            null
-          ],
-          [
-            "BR",
-            29.9,
-            null
-          ],
-          [
-            "CL",
-            5990.0,
-            null
-          ],
-          [
-            "CO",
-            24900.0,
-            null
-          ],
-          [
-            "DK",
-            39.0,
-            null
-          ],
-          [
-            "EG",
-            249.99,
-            null
-          ],
-          [
-            "IL",
-            14.9,
-            null
-          ],
-          [
-            "NO",
-            59.0,
-            null
-          ],
-          [
-            "NZ",
-            9.99,
-            null
-          ],
-          [
-            "PE",
-            22.9,
-            null
-          ],
-          [
-            "RU",
-            449.0,
-            null
-          ],
-          [
-            "SA",
-            19.99,
-            null
-          ],
-          [
-            "TR",
-            249.99,
-            null
-          ],
-          [
-            "UA",
-            270.0,
-            null
-          ],
-          [
-            "ZA",
-            99.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.scdl5"
       },
       {
-        "sku": "xsolla.sky.scdl50",
-        "changes": [
-          [
-            "AE",
-            199.99,
-            null
-          ],
-          [
-            "AU",
-            79.99,
-            null
-          ],
-          [
-            "BR",
-            299.9,
-            null
-          ],
-          [
-            "CL",
-            59990.0,
-            null
-          ],
-          [
-            "CO",
-            229900.0,
-            null
-          ],
-          [
-            "DK",
-            399.0,
-            null
-          ],
-          [
-            "EG",
-            2499.99,
-            null
-          ],
-          [
-            "IL",
-            149.9,
-            null
-          ],
-          [
-            "NO",
-            599.0,
-            null
-          ],
-          [
-            "NZ",
-            99.99,
-            null
-          ],
-          [
-            "PE",
-            229.9,
-            null
-          ],
-          [
-            "RU",
-            4490.0,
-            null
-          ],
-          [
-            "SA",
-            199.99,
-            null
-          ],
-          [
-            "TR",
-            2499.99,
-            null
-          ],
-          [
-            "UA",
-            2700.0,
-            null
-          ],
-          [
-            "ZA",
-            999.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.scdl50"
       },
       {
-        "sku": "xsolla.sky.spassg",
-        "changes": [
-          [
-            "AE",
-            39.99,
-            null
-          ],
-          [
-            "AU",
-            14.99,
-            null
-          ],
-          [
-            "BR",
-            59.9,
-            null
-          ],
-          [
-            "CL",
-            9990.0,
-            null
-          ],
-          [
-            "CO",
-            49900.0,
-            null
-          ],
-          [
-            "DK",
-            89.0,
-            null
-          ],
-          [
-            "EG",
-            499.99,
-            null
-          ],
-          [
-            "IL",
-            29.9,
-            null
-          ],
-          [
-            "NO",
-            129.0,
-            null
-          ],
-          [
-            "NZ",
-            19.99,
-            null
-          ],
-          [
-            "PE",
-            44.9,
-            null
-          ],
-          [
-            "RU",
-            899.0,
-            null
-          ],
-          [
-            "SA",
-            39.99,
-            null
-          ],
-          [
-            "TR",
-            499.99,
-            null
-          ],
-          [
-            "UA",
-            540.0,
-            null
-          ],
-          [
-            "ZA",
-            199.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.spassg"
       },
       {
-        "sku": "xsolla.sky.spassp3",
-        "changes": [
-          [
-            "AE",
-            79.99,
-            null
-          ],
-          [
-            "AU",
-            29.99,
-            null
-          ],
-          [
-            "BR",
-            129.9,
-            null
-          ],
-          [
-            "CL",
-            22990.0,
-            null
-          ],
-          [
-            "CO",
-            99900.0,
-            null
-          ],
-          [
-            "DK",
-            179.0,
-            null
-          ],
-          [
-            "EG",
-            999.99,
-            null
-          ],
-          [
-            "IL",
-            59.9,
-            null
-          ],
-          [
-            "NO",
-            249.0,
-            null
-          ],
-          [
-            "NZ",
-            39.99,
-            null
-          ],
-          [
-            "PE",
-            89.9,
-            null
-          ],
-          [
-            "RU",
-            1790.0,
-            null
-          ],
-          [
-            "SA",
-            89.99,
-            null
-          ],
-          [
-            "TR",
-            999.99,
-            null
-          ],
-          [
-            "UA",
-            1050.0,
-            null
-          ],
-          [
-            "ZA",
-            399.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.spassp3"
       },
       {
-        "sku": "xsolla.sky.spassr",
-        "changes": [
-          [
-            "AE",
-            39.99,
-            null
-          ],
-          [
-            "AU",
-            14.99,
-            null
-          ],
-          [
-            "BR",
-            59.9,
-            null
-          ],
-          [
-            "CL",
-            9990.0,
-            null
-          ],
-          [
-            "CO",
-            49900.0,
-            null
-          ],
-          [
-            "DK",
-            89.0,
-            null
-          ],
-          [
-            "EG",
-            499.99,
-            null
-          ],
-          [
-            "IL",
-            29.9,
-            null
-          ],
-          [
-            "NO",
-            129.0,
-            null
-          ],
-          [
-            "NZ",
-            19.99,
-            null
-          ],
-          [
-            "PE",
-            44.9,
-            null
-          ],
-          [
-            "RU",
-            899.0,
-            null
-          ],
-          [
-            "SA",
-            39.99,
-            null
-          ],
-          [
-            "TR",
-            499.99,
-            null
-          ],
-          [
-            "UA",
-            540.0,
-            null
-          ],
-          [
-            "ZA",
-            199.99,
-            null
-          ]
-        ]
+        "sku": "xsolla.sky.spassr"
       }
     ],
+    "changed": [],
     "n": [
       0,
-      0,
-      7
+      7,
+      0
     ],
     "recorded": true,
     "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2026-12-31 15:30:39",
+      "added": [],
+      "removed": [
+        {
+          "sku": "xsolla.sky.scdl10"
+        },
+        {
+          "sku": "xsolla.sky.scdl20"
+        },
+        {
+          "sku": "xsolla.sky.scdl5"
+        },
+        {
+          "sku": "xsolla.sky.scdl50"
+        },
+        {
+          "sku": "xsolla.sky.spassg"
+        },
+        {
+          "sku": "xsolla.sky.spassp3"
+        },
+        {
+          "sku": "xsolla.sky.spassr"
+        }
+      ],
+      "changed": [],
+      "n": [
+        0,
+        7,
+        0
+      ]
+    },
     {
       "at": "2026-12-31 15:00:41",
       "added": [],
@@ -2598,7 +2057,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2623,7 +2082,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2648,7 +2107,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2673,7 +2132,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2772,7 +2231,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2795,7 +2254,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },
@@ -2818,7 +2277,7 @@
         ],
         [
           "2026-10-16",
-          null
+          "2026-12-31"
         ]
       ]
     },

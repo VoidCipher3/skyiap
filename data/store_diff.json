@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2026-12-31 15:30:39",
+    "checked": "2026-12-31 16:00:38",
     "first_run": false,
     "history_count": 18,
     "history_limit": 200,
@@ -40,7 +40,7 @@
       0
     ],
     "recorded": true,
-    "unchanged_since": false
+    "unchanged_since": true
   },
   "history": [
     {

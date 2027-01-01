@@ -35,6 +35,111 @@
   ],
   "items": [
     {
+      "sku": "xsolla.sky.scdl10",
+      "status": "unlisted",
+      "name": "35 季節蠟燭",
+      "image": "https://sky.thatg.co/xsolla/scdl10-7fec0aeff672b1557c10f68284429d04.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 9.99,
+      "points_reward": 10,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.scdl20",
+      "status": "unlisted",
+      "name": "72 季節蠟燭",
+      "image": "https://sky.thatg.co/xsolla/scdl20-cf4a7a37d6fc219b4770d90b5d1fc4b9.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 19.99,
+      "points_reward": 20,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.scdl5",
+      "status": "unlisted",
+      "name": "15 季節蠟燭",
+      "image": "https://sky.thatg.co/xsolla/scdl5-7ab543f0d8322cd85b76978e9f564cc7.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 4.99,
+      "points_reward": 5,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.scdl50",
+      "status": "unlisted",
+      "name": "190 季節蠟燭",
+      "image": "https://sky.thatg.co/xsolla/scdl50-c3ee19dae8cb9f2139c27cedad258699.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 49.99,
+      "points_reward": 50,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.spassg",
+      "status": "unlisted",
+      "name": "季票（禮物）",
+      "image": "https://sky.thatg.co/xsolla/spassg-dd743d864f9e5572d28d87030ed6f2b9.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 9.99,
+      "points_reward": 10,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.spassp3",
+      "status": "unlisted",
+      "name": "季節禮包",
+      "image": "https://sky.thatg.co/xsolla/spassp3-ff71d2db8bc643d15063c8d331780a96.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 19.99,
+      "points_reward": 20,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "sku": "xsolla.sky.spassr",
+      "status": "unlisted",
+      "name": "普通季票",
+      "image": "https://sky.thatg.co/xsolla/spassr-e595920f56354f2e9d4e63175134e56c.png",
+      "groups": [
+        "seasons"
+      ],
+      "usd": 9.99,
+      "points_reward": 10,
+      "points_price": 0,
+      "from": "2026-10-16T00:00:00-08:00",
+      "until": "2026-12-31T23:59:00-08:00",
+      "first_seen": "2027-01-01"
+    },
+    {
       "sku": "xsolla.sky.snc184",
       "status": "upcoming",
       "name": "藍色束帽",
@@ -239,5 +344,5 @@
       "result": "listed"
     }
   ],
-  "updated": "2027-01-01 00:00:36"
+  "updated": "2027-01-01 16:00:33"
 }

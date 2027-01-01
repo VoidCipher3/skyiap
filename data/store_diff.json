@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "meta": {
-    "checked": "2027-01-01 15:30:37",
+    "checked": "2027-01-01 16:00:33",
     "first_run": false,
-    "history_count": 19,
+    "history_count": 20,
     "history_limit": 200,
     "history_trimmed": 0
   },
   "latest": {
-    "at": "2027-01-01 00:00:36",
-    "added": [
+    "at": "2027-01-01 16:00:33",
+    "added": [],
+    "removed": [
       {
         "sku": "xsolla.sky.scdl10"
       },
@@ -32,17 +33,49 @@
         "sku": "xsolla.sky.spassr"
       }
     ],
-    "removed": [],
     "changed": [],
     "n": [
-      7,
       0,
+      7,
       0
     ],
     "recorded": true,
-    "unchanged_since": true
+    "unchanged_since": false
   },
   "history": [
+    {
+      "at": "2027-01-01 16:00:33",
+      "added": [],
+      "removed": [
+        {
+          "sku": "xsolla.sky.scdl10"
+        },
+        {
+          "sku": "xsolla.sky.scdl20"
+        },
+        {
+          "sku": "xsolla.sky.scdl5"
+        },
+        {
+          "sku": "xsolla.sky.scdl50"
+        },
+        {
+          "sku": "xsolla.sky.spassg"
+        },
+        {
+          "sku": "xsolla.sky.spassp3"
+        },
+        {
+          "sku": "xsolla.sky.spassr"
+        }
+      ],
+      "changed": [],
+      "n": [
+        0,
+        7,
+        0
+      ]
+    },
     {
       "at": "2027-01-01 00:00:36",
       "added": [
@@ -2094,7 +2127,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2123,7 +2156,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2152,7 +2185,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2181,7 +2214,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2284,7 +2317,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2311,7 +2344,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
@@ -2338,7 +2371,7 @@
         ],
         [
           "2027-01-01",
-          null
+          "2027-01-01"
         ]
       ]
     },
